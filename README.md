@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Juan
 
-I’m a university student working on automation, AI, and backend systems — mostly building tools and workflows that are technically production-ready because they worked on my machine.
+I'm a university student working on automation, AI, and backend systems — mostly building tools and workflows that are technically production-ready because they worked on my machine.
 
 🛠️ **What I enjoy:**
 
@@ -12,7 +12,7 @@ I’m a university student working on automation, AI, and backend systems — mo
 
 ---
 
-You can view [my entire portfolio here](https://jgalec.dev/en) :)
+You can check [my entire portfolio here](https://jgalec.dev/en) :)
 
 ---
 
