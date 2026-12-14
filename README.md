@@ -28,14 +28,6 @@ My personal space for nerdy projects, game-related tools, and software experimen
 
 > Explore more at [commander-spaceman](https://github.com/commander-spaceman)
 
-### 🎮 louranveil
-
-A dedicated space for ROM machine translation and retro game localization.
-
-- [dark-law-es](https://github.com/louranveil/dark-law-es) **(WIP)** — Machine-assisted Spanish fan translation of *Dark Law: Meaning of Death* (1997) for the SNES/Super Famicom, distributed as a BPS patch.
-
-> Explore more at [louranveil](https://github.com/louranveil)
-
 ### More Projects
 
 - [firefox-workspaces](https://github.com/jgalec/firefox-workspaces) — Lightweight workspace manager for Firefox, inspired by the workspaces feature in Microsoft Edge.
